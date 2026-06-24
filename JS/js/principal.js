@@ -10,7 +10,7 @@ for (let i = 0; i < pacientes.length; i++) {
     var tdPeso = paciente.querySelector(".info-peso");
     var peso = tdPeso.textContent;
     var tdAltura = paciente.querySelector(".info-altura");
-    var altura = tdAtura.textContent;
+    var altura = tdAltura.textContent;
     var tdImc = paciente.querySelector(".info-imc");
 
 
@@ -29,7 +29,7 @@ for (let i = 0; i < pacientes.length; i++) {
     if (!alturaEhValido) {
         //alturaEhValido = false;
         paciente.classList.add("paciente-invalido");
-        tdAtura.textContent = "Altura Inválida!"
+        tdAltura.textContent = "Altura Inválida!"
     }
 
 
