@@ -1,0 +1,27 @@
+    body {
+            background-color: #fcfcfc;
+            text-align: justify;
+            margin: auto;
+            width: 850px;
+        }
+
+        h1 {
+            border-top: #764e36 solid;
+            border-bottom: #764e36 solid;
+            color: #764e36;
+        }
+
+        h2 {
+            background-color: #764e36;
+            color: white;
+        }
+
+        img {
+            border: #764e36;
+            border-style: solid;
+            padding: 10px;
+        }
+
+        a{
+            color: #764e36;
+        }

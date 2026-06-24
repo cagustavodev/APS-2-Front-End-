@@ -1,0 +1,57 @@
+body{
+    margin-top: 5%;
+    text-align: center;
+}
+
+main{
+    text-align: center;
+    padding: 25px;
+}
+
+main ul {
+    margin-left: 0;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+h1{
+    color:midnightblue;
+    text-decoration: underline;
+    margin-bottom: 5px;
+    margin-top: 0;
+}
+
+h3, h4, h5{
+    margin-top: 0;
+    color: rgb(48, 103, 158);
+    text-decoration: none;
+}
+
+a{
+    color: orange;
+}
+
+li{
+    margin-bottom: 5px;
+}
+
+.main{
+    border: 2px midnightblue solid ;
+    width: 30%;
+    margin: 5px auto;
+    padding: 20px;
+    background-color:honeydew;
+}
+
+.footer{
+    border: 2px midnightblue solid ;
+    width: 15%;
+    margin: 10px auto;
+    padding: 10px;
+    background-color:honeydew;
+}
+
+div{
+    margin-bottom: 5px;
+}
